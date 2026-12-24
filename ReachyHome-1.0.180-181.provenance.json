@@ -1,0 +1,14 @@
+{
+  "artifact": {
+    "filename": "ReachyHome-1.0.180-181.zip",
+    "sha256": "305b7a18dfc6388b093e87d68b50b53211561d1e4552c761c396a3831b69d479",
+    "size_bytes": 71526074
+  },
+  "build_number": "181",
+  "bundle_identifier": "ca.northmortgage.reachy-home",
+  "generated_at": "2026-12-24T17:13:38.006275+00:00",
+  "marketing_version": "1.0.180",
+  "product": "Reachy Home",
+  "schema_version": 1,
+  "source_commit": "85969ef22a8c01f405e169c576d264479225bf67"
+}
