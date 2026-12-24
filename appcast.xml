@@ -3,13 +3,13 @@
     <channel>
         <title>ReachyHome</title>
         <item>
-            <title>1.0.183</title>
-            <pubDate>Thu, 24 Dec 2026 14:26:36 -0600</pubDate>
-            <sparkle:version>184</sparkle:version>
-            <sparkle:shortVersionString>1.0.183</sparkle:shortVersionString>
+            <title>1.0.184</title>
+            <pubDate>Thu, 24 Dec 2026 16:42:45 -0600</pubDate>
+            <sparkle:version>185</sparkle:version>
+            <sparkle:shortVersionString>1.0.184</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink>https://brygal1.github.io/ReachyHome-Updates/ReachyHome-1.0.183-184.md</sparkle:releaseNotesLink>
-            <enclosure url="https://brygal1.github.io/ReachyHome-Updates/ReachyHome-1.0.183-184.zip" length="71527272" type="application/octet-stream" sparkle:edSignature="CdQ4j8GOxja2XdFH+G9/Dpph3NN1mbNRMy23VZ/1D0MQrkuoM5yn/m3ciSSqM63J33W1rXrrzJRTdYzfjjrgBQ=="/>
+            <sparkle:releaseNotesLink>https://brygal1.github.io/ReachyHome-Updates/ReachyHome-1.0.184-185.md</sparkle:releaseNotesLink>
+            <enclosure url="https://brygal1.github.io/ReachyHome-Updates/ReachyHome-1.0.184-185.zip" length="71532569" type="application/octet-stream" sparkle:edSignature="YIXXcf8Xw4ySui4HpC4Y6m17l4n/+xDo7VBH1tkWW/yPRYOnJ2zwOC7+xJJdqGwqYSo436A4GobneaLkVKlkBQ=="/>
         </item>
     </channel>
 </rss>
